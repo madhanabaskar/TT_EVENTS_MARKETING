@@ -8,6 +8,7 @@ import {
 import { MotionConfig } from 'framer-motion';
 import { Navbar } from './components/Navbar';
 import { Footer } from './components/Footer';
+import { FloatingActions } from './components/FloatingActions';
 import { CinematicIntro } from './components/CinematicIntro';
 import { ErrorBoundary } from './components/ErrorBoundary';
 import { HomePage } from './pages/HomePage';
@@ -62,6 +63,7 @@ export function App() {
             <Navbar />
             <AnimatedRoutes />
             <Footer />
+            <FloatingActions />
           </div>
         </BrowserRouter>
       </MotionConfig>
