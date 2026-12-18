@@ -90,9 +90,12 @@ export function ContactPage() {
                   <p className="text-xs font-semibold tracking-[0.16em] uppercase text-[#3B071D]">
                     Email
                   </p>
-                  <p className="text-sm italic text-[#5C5258] mt-1">
-                    {BRAND_CONFIG.contact.emailPlaceholder}
-                  </p>
+                  <a
+                    href={BRAND_CONFIG.contact.emailHref}
+                    className="text-sm text-[#282126] hover:text-[#64152F] transition-colors mt-1 inline-block font-medium break-all"
+                  >
+                    {BRAND_CONFIG.contact.email}
+                  </a>
                 </div>
               </div>
             </div>

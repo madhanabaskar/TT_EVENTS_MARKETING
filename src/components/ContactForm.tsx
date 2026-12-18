@@ -276,21 +276,31 @@ Message: ${form.message}`;
           className="p-6 bg-[#E7DCCB]/70 border border-[#C5A46D] text-sm text-[#282126] space-y-3"
         >
           <p className="font-medium text-[#3B071D]">
-            Enquiry Validated — Form Endpoint Pending Configuration
+            Enquiry Ready to Send
           </p>
           <p className="text-[#5C5258] leading-relaxed">
-            Your enquiry details have been validated. Once a verified email or form service
-            endpoint is connected in <code className="text-xs bg-[#F7F1E8] px-1.5 py-0.5">siteData.ts</code>,
-            submissions will send automatically. You can copy your formatted enquiry below:
+            Your enquiry details have been validated. Send them directly via email to{' '}
+            <span className="font-medium text-[#3B071D]">{BRAND_CONFIG.contact.email}</span>{' '}
+            or copy the formatted summary below:
           </p>
-          <button
-            type="button"
-            onClick={handleCopySummary}
-            className="inline-flex items-center gap-2 px-4 py-2 bg-[#3B071D] text-[#F7F1E8] text-xs tracking-[0.16em] uppercase hover:bg-[#64152F] transition-colors"
-          >
-            {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
-            <span>{copied ? 'Copied Enquiry Summary' : 'Copy Enquiry Summary'}</span>
-          </button>
+          <div className="flex flex-wrap gap-3">
+            <a
+              href={`mailto:${BRAND_CONFIG.contact.email}?subject=${encodeURIComponent(
+                `Event Enquiry: ${form.eventType} — ${form.name}`
+              )}&body=${encodeURIComponent(formattedSummary)}`}
+              className="inline-flex items-center gap-2 px-4 py-2 bg-[#3B071D] text-[#F7F1E8] text-xs tracking-[0.16em] uppercase hover:bg-[#64152F] transition-colors"
+            >
+              Send via Email App
+            </a>
+            <button
+              type="button"
+              onClick={handleCopySummary}
+              className="inline-flex items-center gap-2 px-4 py-2 border border-[#3B071D] text-[#3B071D] text-xs tracking-[0.16em] uppercase hover:bg-[#3B071D] hover:text-[#F7F1E8] transition-colors"
+            >
+              {copied ? <Check className="w-3.5 h-3.5" /> : <Copy className="w-3.5 h-3.5" />}
+              <span>{copied ? 'Copied Enquiry Summary' : 'Copy Enquiry Summary'}</span>
+            </button>
+          </div>
         </div>
       )}
     </form>

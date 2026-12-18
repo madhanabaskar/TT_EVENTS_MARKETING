@@ -35,7 +35,8 @@ export const BRAND_CONFIG = {
       'https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3694.7442674398008!2d80.1734742!3d13.030996400000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5261349f728357%3A0xc7986828b866268c!2sTT%20Events%20%26%20Marketing!5e1!3m2!1sen!2sin!4v1797598371645!5m2!1sen!2sin',
     mapsDirectionsUrl:
       'https://www.google.com/maps/search/?api=1&query=TT+Events+%26+Marketing+13.0309964,80.1734742',
-    emailPlaceholder: '[Client Email Address — Pending Confirmation]',
+    email: 'tteventsg@gmail.com',
+    emailHref: 'mailto:tteventsg@gmail.com',
     formEndpoint: '',
   },
   socials: [

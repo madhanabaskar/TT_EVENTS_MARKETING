@@ -111,9 +111,12 @@ export function Footer() {
               </div>
               <div className="flex items-start gap-3">
                 <Mail className="w-4 h-4 text-[#C5A46D] shrink-0 mt-0.5" />
-                <span className="text-[#E7DCCB]/65 italic">
-                  {BRAND_CONFIG.contact.emailPlaceholder}
-                </span>
+                <a
+                  href={BRAND_CONFIG.contact.emailHref}
+                  className="hover:text-[#C5A46D] transition-colors break-all"
+                >
+                  {BRAND_CONFIG.contact.email}
+                </a>
               </div>
             </div>
 
