@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+@theme {
+  --color-burgundy: #3B071D;
+  --color-wine: #64152F;
+  --color-champagne: #C5A46D;
+  --color-champagne-light: #D8BF91;
+  --color-ivory: #F7F1E8;
+  --color-beige: #E7DCCB;
+  --color-charcoal: #282126;
+  --color-muted: #5C5258;
+
+  --font-serif: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "DM Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-ivory);
+    color: var(--color-charcoal);
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-serif);
+    font-weight: 500;
+    letter-spacing: -0.01em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+/* Subtle editorial hairline divider */
+.editorial-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(197, 164, 109, 0.55) 20%,
+    rgba(197, 164, 109, 0.55) 80%,
+    transparent 100%
+  );
+}
+
