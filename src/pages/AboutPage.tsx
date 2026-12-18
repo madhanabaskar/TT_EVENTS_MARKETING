@@ -90,16 +90,20 @@ export function AboutPage() {
           <StaggerGrid className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-7">
             {APPROACH_STEPS.map((item) => (
               <StaggerItem key={item.step}>
-                <div className="h-full bg-[#F7F1E8] border border-[#C5A46D]/30 p-7 flex flex-col">
-                  <span className="font-serif text-3xl text-[#C5A46D] mb-4">
+                <div className="group relative h-full bg-[#F7F1E8] border border-[#C5A46D]/30 p-7 flex flex-col transition-all duration-400 ease-out hover:-translate-y-1.5 hover:border-[#C5A46D] hover:shadow-[0_18px_42px_rgba(59,7,29,0.1)]">
+                  <span className="font-serif text-3xl text-[#C5A46D] mb-4 transition-transform duration-300 group-hover:scale-105 origin-left">
                     {item.step}
                   </span>
-                  <h3 className="font-serif text-2xl text-[#3B071D] mb-3">
+                  <h3 className="font-serif text-2xl text-[#3B071D] mb-3 transition-colors duration-300 group-hover:text-[#64152F]">
                     {item.title}
                   </h3>
                   <p className="text-sm text-[#5C5258] leading-relaxed">
                     {item.description}
                   </p>
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute bottom-0 left-0 h-[2px] w-0 bg-[#C5A46D] transition-all duration-500 ease-out group-hover:w-full"
+                  />
                 </div>
               </StaggerItem>
             ))}
@@ -121,16 +125,20 @@ export function AboutPage() {
           <StaggerGrid className="grid grid-cols-1 md:grid-cols-3 gap-8">
             {SERVICES_DATA.map((service) => (
               <StaggerItem key={service.id}>
-                <div className="h-full border border-[#C5A46D]/30 bg-[#E7DCCB]/35 p-8">
+                <div className="group relative h-full border border-[#C5A46D]/30 bg-[#E7DCCB]/35 p-8 transition-all duration-400 ease-out hover:-translate-y-1.5 hover:border-[#C5A46D] hover:bg-[#F7F1E8] hover:shadow-[0_18px_42px_rgba(59,7,29,0.1)]">
                   <p className="text-[11px] font-medium tracking-[0.22em] uppercase text-[#C5A46D] mb-2">
                     {service.eyebrow}
                   </p>
-                  <h3 className="font-serif text-2xl sm:text-3xl text-[#3B071D] mb-3">
+                  <h3 className="font-serif text-2xl sm:text-3xl text-[#3B071D] mb-3 transition-colors duration-300 group-hover:text-[#64152F]">
                     {service.title}
                   </h3>
                   <p className="text-sm text-[#5C5258] leading-relaxed">
                     {service.fullDescription}
                   </p>
+                  <span
+                    aria-hidden="true"
+                    className="pointer-events-none absolute bottom-0 left-0 h-[2px] w-0 bg-[#C5A46D] transition-all duration-500 ease-out group-hover:w-full"
+                  />
                 </div>
               </StaggerItem>
             ))}
