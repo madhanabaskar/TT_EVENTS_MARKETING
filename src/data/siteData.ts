@@ -350,7 +350,34 @@ export const VERIFIED_REVIEWS: ClientReview[] = [
     rating: 5,
     timeLabel: 'Google Review',
     reviewText:
-      'We recently had a fantastic experience with TT Events! They handled our photoshoot beautifully and created a stunning photo album that we will cherish forever. The quality of their work is truly awesome, and they delivered everything right on time, just as promised. Highly recommended for anyone looking for event planning, surprises, and professional photography services.',
+      'We recently had a fantastic experience with TT Events! They handled our photoshoot beautifully and created a stunning photo album that we will cherish forever. The quality of their work is truly awesome, and they delivered everything right on time, just as promised.',
+  },
+  {
+    id: 'demo-1',
+    clientName: 'Sample Client — Demo Review',
+    eventType: 'Wedding Reception · Demo Placeholder',
+    rating: 5,
+    timeLabel: 'Demo Review',
+    reviewText:
+      'Sample review slot: From floral stage styling to guest coordination, every detail of the evening felt warm, organized, and effortlessly memorable.',
+  },
+  {
+    id: 'demo-2',
+    clientName: 'Sample Client — Demo Review',
+    eventType: 'Corporate Gathering · Demo Placeholder',
+    rating: 5,
+    timeLabel: 'Demo Review',
+    reviewText:
+      'Sample review slot: Seamless scheduling, thoughtful hospitality, and polished event photography that captured our annual gathering beautifully.',
+  },
+  {
+    id: 'demo-3',
+    clientName: 'Sample Client — Demo Review',
+    eventType: 'Milestone Celebration · Demo Placeholder',
+    rating: 5,
+    timeLabel: 'Demo Review',
+    reviewText:
+      'Sample review slot: Attentive planning and creative decor transformed our family celebration into an evening everyone still talks about.',
   },
 ];
 

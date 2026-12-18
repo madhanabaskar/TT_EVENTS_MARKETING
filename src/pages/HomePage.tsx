@@ -4,7 +4,7 @@ import { Hero } from '../components/Hero';
 import { SectionHeading } from '../components/SectionHeading';
 import { ServiceCard } from '../components/ServiceCard';
 import { CircularGallery } from '../components/CircularGallery';
-import { TestimonialCard } from '../components/TestimonialCard';
+import { TestimonialCarousel } from '../components/TestimonialCarousel';
 import { CTASection } from '../components/CTASection';
 import { RevealSection, StaggerGrid, StaggerItem } from '../components/MotionPrimitives';
 import { usePageMeta } from '../hooks/usePageMeta';
@@ -166,19 +166,7 @@ export function HomePage() {
                       />
                     </RevealSection>
 
-                    <StaggerGrid className="grid grid-cols-1 md:grid-cols-3 gap-7">
-                      {VERIFIED_REVIEWS.map((review) => (
-                        <StaggerItem key={review.id}>
-                          <TestimonialCard
-                            clientName={review.clientName}
-                            eventType={review.eventType}
-                            reviewText={review.reviewText}
-                            rating={review.rating}
-                            sourceLabel={review.timeLabel}
-                          />
-                        </StaggerItem>
-                      ))}
-                    </StaggerGrid>
+                    <TestimonialCarousel reviews={VERIFIED_REVIEWS} intervalMs={4500} />
                 </div>
               </section>
 

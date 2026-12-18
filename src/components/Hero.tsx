@@ -68,12 +68,12 @@ export function Hero({
         />
       </motion.div>
 
-      {/* Deep Burgundy Editorial Overlay */}
+      {/* Deep Burgundy Editorial Overlay + Center Readability Vignette */}
       <div
         className="absolute inset-0"
         style={{
           background:
-            'linear-gradient(180deg, rgba(59,7,29,0.72) 0%, rgba(59,7,29,0.58) 50%, rgba(40,33,38,0.82) 100%)',
+            'radial-gradient(ellipse at 50% 50%, rgba(59,7,29,0.62) 0%, rgba(59,7,29,0.38) 55%, rgba(40,33,38,0.58) 100%), linear-gradient(180deg, rgba(59,7,29,0.45) 0%, rgba(59,7,29,0.28) 50%, rgba(40,33,38,0.62) 100%)',
         }}
       />
 
@@ -84,7 +84,7 @@ export function Hero({
             initial={shouldReduceMotion ? false : { opacity: 0, y: 14 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.7, ease: [0.22, 1, 0.36, 1] }}
-            className="text-xs sm:text-[13px] font-medium tracking-[0.3em] uppercase text-[#C5A46D] mb-5"
+            className="text-xs sm:text-[13px] font-medium tracking-[0.3em] uppercase text-[#C5A46D] mb-5 drop-shadow-[0_2px_10px_rgba(20,3,10,0.8)]"
           >
             {eyebrow}
           </motion.p>
@@ -94,7 +94,7 @@ export function Hero({
           initial={shouldReduceMotion ? false : { opacity: 0, y: 18 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.85, delay: 0.1, ease: [0.22, 1, 0.36, 1] }}
-          className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-[4.25rem] leading-[1.08] font-medium text-[#F7F1E8]"
+          className="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-[4.25rem] leading-[1.08] font-medium text-[#F7F1E8] drop-shadow-[0_3px_18px_rgba(20,3,10,0.75)]"
         >
           {headline}
         </motion.h1>
@@ -104,7 +104,7 @@ export function Hero({
             initial={shouldReduceMotion ? false : { opacity: 0, y: 16 }}
             animate={{ opacity: 1, y: 0 }}
             transition={{ duration: 0.85, delay: 0.22, ease: [0.22, 1, 0.36, 1] }}
-            className="mt-6 text-base sm:text-lg text-[#E7DCCB]/90 max-w-2xl mx-auto leading-relaxed font-normal"
+            className="mt-6 text-base sm:text-lg text-[#F7F1E8]/95 max-w-2xl mx-auto leading-relaxed font-normal drop-shadow-[0_2px_12px_rgba(20,3,10,0.85)]"
           >
             {supportingText}
           </motion.p>
